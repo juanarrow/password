@@ -22,7 +22,7 @@ public class DigitosUtility{
     private static int voltea(int numero){
         numero = numero*10+1;
         int volteado = 0;
-        int digitos = longitud(numero);
+        int digitos = digitos(numero);
         while(numero!=0){
             int digito = numero%10;
             volteado = volteado*10+digito;
@@ -36,7 +36,7 @@ public class DigitosUtility{
      * @param numero
      * @return
      */
-    private static int longitud(int numero){
+    private static int digitos(int numero){
         int numeros = 0;
         while(numero!=0){
             numero/=10;
